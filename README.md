@@ -59,7 +59,6 @@ All repositories: [github.com/0x0806?tab=repositories](https://github.com/0x0806
 - ⬆️ Pushed 1 commit to [0x0806/securechat](https://github.com/0x0806/securechat) · <sub>2026-11-27</sub>
 - 🍴 Forked [zalexdev/strykerapp](https://github.com/zalexdev/strykerapp) · <sub>2026-11-28</sub>
 - ⭐ Starred [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · <sub>2026-11-11</sub>
-- ⭐ Starred [affaan-m/ECC](https://github.com/affaan-m/ECC) · <sub>2026-11-10</sub>
 <!--END_SECTION:activity-->
 
 ## Certifications
@@ -75,7 +74,7 @@ All offensive work is performed with explicit authorization and within an agreed
 <div align="center">
 
 <!--START_SECTION:updated-->
-<sub>🕒 Auto-updated: 2026-12-10 11:53 UTC</sub>
+<sub>🕒 Auto-updated: 2026-12-11 04:56 UTC</sub>
 <!--END_SECTION:updated-->
 
 </div>
